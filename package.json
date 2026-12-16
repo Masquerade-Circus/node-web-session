@@ -1,0 +1,51 @@
+{
+  "name": "node-web-session",
+  "version": "1.0.0",
+  "description": "Run browser-oriented code in Node.js with a lightweight DOM and isolated async sessions.",
+  "author": { "name": "Masquerade Circus", "url": "https://masquerade-circus.net" },
+  "license": "Apache-2.0",
+  "repository": { "type": "git", "url": "git+https://github.com/Masquerade-Circus/node-web-session.git" },
+  "bugs": { "url": "https://github.com/Masquerade-Circus/node-web-session/issues" },
+  "homepage": "https://github.com/Masquerade-Circus/node-web-session#readme",
+  "keywords": ["nodejs", "dom", "ssr", "web-storage", "browser-history", "async-local-storage"],
+  "type": "commonjs",
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/types/index.d.ts",
+  "exports": {
+    ".": {
+      "import": { "types": "./dist/types/index.d.mts", "default": "./dist/index.mjs" },
+      "require": { "types": "./dist/types/index.d.ts", "default": "./dist/index.js" },
+      "default": "./dist/index.mjs"
+    },
+    "./source": "./src/index.ts",
+    "./dist/index.min.js": "./dist/index.min.js"
+  },
+  "files": ["src/", "dist/", "NOTICE"],
+  "scripts": {
+    "test": "bun test ./tests",
+    "test:examples": "npm --workspaces=false --prefix ./examples/inferno test && npm --workspaces=false --prefix ./examples/preact test && npm --workspaces=false --prefix ./examples/react test && npm --workspaces=false --prefix ./examples/svelte test && npm --workspaces=false --prefix ./examples/vue test",
+    "build": "bun run scripts/build.ts"
+  },
+  "engines": { "node": ">=22.0.0" },
+  "packageManager": "npm@11.16.0",
+  "dependencies": { "toolroom": "1.0.3" },
+  "devDependencies": {
+    "@types/node": "22.15.3",
+    "buffalo-bench": "3.0.0",
+    "esbuild": "0.28.2",
+    "happy-dom": "20.14.6",
+    "jsdom": "29.1.1",
+    "linkedom": "0.18.15",
+    "playwright-core": "1.66.0",
+    "preact": "10.26.6",
+    "preact-render-to-string": "6.5.13",
+    "puppeteer-core": "26.2.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "rollup": "4.70.2",
+    "typescript": "6.0.3",
+    "vue": "3.5.47"
+  }
+}

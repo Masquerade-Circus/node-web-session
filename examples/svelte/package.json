@@ -1,0 +1,15 @@
+{
+  "name": "node-web-session-example-svelte",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test counter.test.mjs"
+  },
+  "dependencies": {
+    "node-web-session": "file:../..",
+    "svelte": "5.61.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

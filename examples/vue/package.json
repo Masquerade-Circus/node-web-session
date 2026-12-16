@@ -1,0 +1,15 @@
+{
+  "name": "node-web-session-example-vue",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test counter.test.mjs"
+  },
+  "dependencies": {
+    "node-web-session": "file:../..",
+    "vue": "3.5.47"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

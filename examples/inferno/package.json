@@ -1,0 +1,16 @@
+{
+  "name": "node-web-session-example-inferno",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test counter.test.mjs"
+  },
+  "dependencies": {
+    "inferno": "10.0.1",
+    "inferno-create-element": "10.0.1",
+    "node-web-session": "file:../.."
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

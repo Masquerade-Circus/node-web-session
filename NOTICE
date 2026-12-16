@@ -1,0 +1,7 @@
+NodeRuntime includes code from the Node runtime, ServerStorage, and lightweight
+DOM adapter of Valyrian.js by Masquerade Circus, licensed under the Apache
+License, Version 2.0.
+https://github.com/Masquerade-Circus/valyrian.js
+
+The runtime, storage, and DOM sources were modified for independent distribution
+as NodeRuntime.
