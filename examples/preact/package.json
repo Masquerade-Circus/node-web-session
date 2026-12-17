@@ -7,7 +7,7 @@
   },
   "dependencies": {
     "node-web-session": "file:../..",
-    "preact": "10.26.6"
+    "preact": "10.26.10"
   },
   "devDependencies": {
     "esbuild": "0.28.2"
