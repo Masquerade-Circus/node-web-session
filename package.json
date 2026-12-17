@@ -74,7 +74,7 @@
     "@types/node": "22.15.3",
     "buffalo-bench": "3.0.0",
     "esbuild": "0.28.2",
-    "happy-dom": "20.14.6",
+    "happy-dom": "21.0.4",
     "jsdom": "29.1.1",
     "linkedom": "0.18.15",
     "playwright-core": "1.66.0",
