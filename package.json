@@ -61,6 +61,9 @@
     },
     "git": {
       "requireCleanWorkingDir": false
+    },
+    "github": {
+      "release": true
     }
   },
   "engines": {
