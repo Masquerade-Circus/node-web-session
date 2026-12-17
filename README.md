@@ -10,7 +10,7 @@ Node Web Session provides browser-like APIs rather than a browser engine. It doe
 
 ## Usage
 
-The compiled package declares Node.js `>=22.0.0` and supports Active and Maintenance LTS branches that meet that minimum.
+The compiled package declares Node.js `>=22.0.0`. The support policy covers only branches in Active LTS or Maintenance LTS, starting with the oldest branch still in LTS that meets the declared minimum. Check the [official Node.js release schedule](https://nodejs.org/en/about/previous-releases#release-schedule) when choosing a version.
 
 ```sh
 npm install node-web-session
